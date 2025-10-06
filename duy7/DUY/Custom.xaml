@@ -1,0 +1,14 @@
+﻿	<StackPanel Margin="-10,-10,0,0">
+		<Image Height="500" HorizontalAlignment="Center" Source="https://s2.loli.net/2024/10/01/cf5SvQRCF1ng7VP.png" />
+	</StackPanel>
+	<StackPanel Margin="0,0,0,0">
+		<local:MyButton Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                    Text="打开游戏外置说明书" EventType="打开网页" EventData="https://docs.qq.com/doc/DYWxqc2R2Z1hGR0N6" />
+	</StackPanel>
+
+	<StackPanel Margin="0,0,0,0">
+		<StackPanel Orientation="Horizontal" HorizontalAlignment="left" Margin="0,0,0,0">
+			<local:MyButton Margin="0,0,0,0" Width="140" Height="35" HorizontalAlignment="Left" Padding="13,0,13,0"
+                        Text="内存优化" EventType="内存优化" />
+		</StackPanel>
+	</StackPanel>
